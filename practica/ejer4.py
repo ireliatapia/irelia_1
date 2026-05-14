@@ -1,0 +1,6 @@
+nombre= input("Ingrese su nombre: ")
+apellido= input("Ingrese su apellido: ")
+edad= int(input("Ingrese su edad: "))
+altura= float(input("Ingrese su altura en metros: "))
+sexo = bool(input("Ingrese su sexo (True para masculino, False para femenino): "))
+print(f"Tu nombres es {nombre}, tu apellido es {apellido}, tienes {edad} años, tu altura es de {altura} cm y eres {sexo}")

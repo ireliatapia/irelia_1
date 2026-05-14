@@ -1,0 +1,5 @@
+edades = list(map(int, input ("Ingresa varias edades: ").split()))
+mn = min (edades)
+mx = max (edades)
+print ("La edad minima: ", mn)
+print ("La edad maxima: ", mx)
